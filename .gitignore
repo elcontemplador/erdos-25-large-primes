@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+density.tex
+density.aux
+density.log
+density.out
